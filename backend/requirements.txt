@@ -1,0 +1,10 @@
+fastapi[standard]
+uvicorn[standard]
+motor
+pymongo
+pydantic
+pydantic-settings
+python-multipart
+pymupdf
+pymupdf4llm
+aiofiles
